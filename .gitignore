@@ -1,0 +1,47 @@
+# Dependências
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Build (caso use futuramente)
+dist/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Coverage (testes)
+coverage/
+
+# Cache
+.nyc_output/
+
+# Banco local (caso use dumps)
+*.sql
+*.dump
+
+# Arquivos de configuração locais
+config/local.json
+
+# Node lock opcional (se quiser ignorar)
+# package-lock.json
